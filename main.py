@@ -11,6 +11,9 @@ import os
 import sys
 
 REVIEW = (
+    # Four stars, not five: the rating IS the joke — the dog docks a star
+    # because the good slipper is never the one left out. The "room service"
+    # reframe lands the joke early, in the first clause.
     "★★★★ He leaves a slipper by the door every night, half-eaten, "
     "like room service. Docked one star: the good slipper is never "
     "the one he leaves out."
